@@ -1,5 +1,25 @@
-# Tolmach Windows QA updates
+# tolmach.
 
-Release-artifact distribution only. No application source or secrets belong in this repository.
+Windows AI-помощник для технических собеседований и рабочих встреч.
 
-QA clients use the static manifest at `releases/download/qa/latest.json`. QA assets are prereleases. The public update channel is not published.
+Официальный сайт: [tolmach.tech](https://tolmach.tech)
+
+## Скачивание и установка
+
+Актуальные установщики доступны в разделе [Releases](https://github.com/grudametalla/tolmach./releases) и на сайте [tolmach.tech](https://tolmach.tech).
+
+- **Системные требования:** Windows 10 / 11 (x64)
+
+## Автообновления
+
+Подписанные обновления доставляются и устанавливаются автоматически внутри приложения.
+
+## Документы
+
+- Правовая информация: [tolmach.tech/legal](https://tolmach.tech/legal)
+- Пользовательское соглашение (оферта): [tolmach.tech/legal/terms](https://tolmach.tech/legal/terms)
+- Политика обработки персональных данных: [tolmach.tech/legal/privacy](https://tolmach.tech/legal/privacy)
+
+---
+
+> **Примечание:** данный репозиторий используется только для публикации официальных сборок и обновлений Windows.
